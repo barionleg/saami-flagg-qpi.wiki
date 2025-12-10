@@ -1,5 +1,13 @@
 [Welcome to the saami-flagg-qpi wiki!](https://github.com/barionleg/saami-flagg-qpi/wiki/Home)
 
+Med varje Hijackt barns namn, vilka erlevt "рокировка" och blev REABILITERAd av NürbÆRgㅎ eller TeheraИN; men på grund av folkets lågvettenskapligtnivån fortfarande tänkte vi att ej störa någon med eget saker, men väl klassificerat att det Challenge är ej bara mitt, abba globalt og än mer uPp till runtomkring till andra våra SolSystemmer vilka är ett och samma SPACEKRAFTETS IØNiC (IØHიiC_E) Engines på hugh NivåER! 
+
+Remembær Zammer! (Erste AARgAuER VERNSIEN "Ausschwitzad", "Könstlagrad" och vad tänkte de mer? Det blev satir som med OPpA så callad "Romanov" vilket hellst är PomAhöв & ВАgРАтuøн (av Eau Potable & Väg Potable av VATTENRÖRLEdNINgAr hjälpt fölket sedan länge) ... 
+
+Vänliga Hälsningar till SAMI samhällets representanter och mitt goda vänner Pereira Marsal från Kiruna, till och med Ove Veraja (Kiruna, Pajalla), Elsy Andersson (Kiruna), Ole Nordin (Åsarna) och till allt flera svenskar, Sami eller hellst Nordbo människor till och med Svalbard (SvÄlbÅRd).
+
+i.:჻ ♭ARdavelid3e (ARTZfamiljen ARd mm EbernaVakerad sedan 1932)
+
 
 # EXAMPLE: SAAMI FLAGg
 
