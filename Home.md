@@ -1,4 +1,4 @@
-[Welcome to the saami-flagg-qpi wiki!](https://github.com/barionleg/saami-flagg-qpi/wiki/Home)
+[Welcome to the saami-flagg-qpi relaterad wiki!](https://github.com/barionleg/saami-flagg-qpi/wiki/Home)
 
 Med varje Hijackt barns namn, vilka erlevt "рокировка" och blev REABILITERAd av NürbÆRgㅎ eller TeheraИN; men på grund av folkets lågvettenskapligtnivån fortfarande tänkte vi att ej störa någon med eget saker, men väl klassificerat att det Challenge är ej bara mitt, abba globalt og än mer uPp till runtomkring till andra våra SolSystemmer vilka är ett och samma SPACEKRAFTETS IØNiC (IØHიiC_E) Engines på hugh NivåER! 
 
