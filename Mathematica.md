@@ -36,6 +36,9 @@ https://github.com/barionleg/Mathematica/blob/master/Gravity/PIRSA.1710067.Emerg
 [Уравнение Д'ираскЛа.g.  гДЭ Д а Д⚛В нокЛЭАР Nucl[ÆR]()
     Уравнение Шредингера ⚠ OBS! учтите пиправки в cквантОвАЯ [ħ](https://github.com/barionleg/3.142857142857143/wiki/ħ) ПостОЯннАЯ ♾ [РЛАнк](https://ka.wikipedia.org/wiki/პლანკის_მუდმივა) с учётОм [qpi](https://github.com/barionleg/3.142857142857143/wiki) [hАРмонисЛиск Пи](https://github.com/barionleg/3.142857142857143/wiki) илижек µP. (.ru)  [иР☰3.142857142857143](https://barionleg.github.io/3.142857142857143/) ](http://nuclphys.sinp.msu.ru/antimatter/ant02.htm)
 
+[<img width="400" height="190" alt="image" src="https://github.com/user-attachments/assets/28050fd3-17b8-42c1-9d08-d09557d9124c" />
+](http://nuclphys.sinp.msu.ru/antimatter/ant02.htm#:~:text=%D0%AD%D1%82%D0%B0%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%86%D0%B0%20%D1%8F%D0%B2%D0%BB%D1%8F%D0%B5%D1%82%D1%81%D1%8F%20%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%86%D0%B5%D0%B9%20%D0%BF%D0%BE%20%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%BA%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D1%83)
+
 [commutator-of-d'ira'c-gamma-matrices](https://physics.stackexchange.com/questions/144485/commutator-of-dirac-gamma-matrices)
 
 In some sense, the Dirac gamma matrices can be identified with mutually orthogonal unit vectors ([ortogonal](https://en.wikipedia.org/wiki/Orthogonality)) of the Cartesian basis in 3+1 spacetime, with their anti[commutators AL'd'ŒBAR](https://en.wikipedia.org/wiki/Commutator) corresponding to scalar products of the orts (this approach is used, e.g., in the book "The Theory of Spinors" by Cartan, the discoverer of spinors). Then the non-vanishing commutators of gamma-matrices (say, in the form σμν=12[γμ,γν]) can be identified with the so called bivectors (2-dimensional planes in the spacetime spanned by two orts).
